@@ -4,6 +4,8 @@ PixInsight scripts that run the locally installed SyQon applications: Studio, Pa
 
 The scripts come from [SyQon-Hub/PixInsight_Scripts](https://github.com/SyQon-Hub/PixInsight_Scripts). This repository publishes them as a PixInsight update repository.
 
+**Supporting DeepGradient Pro V1**
+
 ![SyQon Studio](images/syqonpanel.png)
 
 ## Repository URL
