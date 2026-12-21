@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xri version="1.0">
+   <description>
+      <p>
+         SyQon Scripts: run the locally installed SyQon applications (Studio, Parallax, Prism, Starless) from PixInsight.
+      </p>
+   </description>
+   <platform os="all" arch="noarch" version="1.9.6:1.9.99">
+      <package fileName="SyQonScripts10.22.2026.zip" sha1="2dca4a3446097a1d21af3d9c35dae4354f3c7a70" type="script" releaseDate="20261022">
+         <title>
+            SyQon Scripts 10.22.2026
+         </title>
+         <remove>
+         </remove>
+         <description>
+            <p>
+               Installs the SyQon scripts under Script &gt; SyQon:
+               Studio v1.1.0, Parallax v1.5, Prism v1.5 and Starless v3.0.2.
+               Studio v1.1.0 supports SyQon Studio 1.1.8 and 1.1.9 with GUI interfaces
+               for external CLI launches from PixInsight, in preparation for Parallax V2.
+               The SyQon applications themselves are not included.
+            </p>
+         </description>
+      </package>
+   </platform>
+</xri>
