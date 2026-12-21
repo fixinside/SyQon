@@ -5,19 +5,21 @@
          SyQon Scripts: run the locally installed SyQon applications (Studio, Parallax, Prism, Starless) from PixInsight.
       </p>
    </description>
-   <platform os="all" arch="noarch" version="1.9.6:1.9.99">
-      <package fileName="SyQonScripts10.22.2026.zip" sha1="2dca4a3446097a1d21af3d9c35dae4354f3c7a70" type="script" releaseDate="20261022">
+   <platform os="all" arch="noarch" version="1.9.4:1.9.99">
+      <package fileName="SyQonScripts12.21.2026.zip" sha1="1fb8c7e5e1d32024676491c0013f508d6982e1e9" type="script" releaseDate="20261221">
          <title>
-            SyQon Scripts 10.22.2026
+            SyQon Scripts 12.21.2026
          </title>
          <remove>
          </remove>
          <description>
             <p>
                Installs the SyQon scripts under Script &gt; SyQon:
-               Studio v1.1.0, Parallax v1.5, Prism v1.5 and Starless v3.0.2.
-               Studio v1.1.0 supports SyQon Studio 1.1.8 and 1.1.9 with GUI interfaces
-               for external CLI launches from PixInsight, in preparation for Parallax V2.
+               Studio v1.1.0-axiomv4-nano-dg, Parallax v1.5, Prism v1.5 and Starless v3.0.2.
+               Studio adds Axiom V4, Axiom Mini, Axiom V3 Legacy, Parallax Nano,
+               DeepGradient Mini and DeepGradient Pro for syqon-cli 1.2.1.
+               All four scripts are ported to PixInsight's V8 JavaScript engine
+               and require PixInsight 1.9.4 or newer.
                The SyQon applications themselves are not included.
             </p>
          </description>
