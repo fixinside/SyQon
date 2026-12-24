@@ -6,18 +6,22 @@
       </p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:1.9.99">
-      <package fileName="SyQonScripts12.21.2026.zip" sha1="1fb8c7e5e1d32024676491c0013f508d6982e1e9" type="script" releaseDate="20261221">
+      <package fileName="SyQonScripts12.24.2026.zip" sha1="a45ba66ace90ebd3ba3692198a0a2388bc807855" type="script" releaseDate="20261224">
          <title>
-            SyQon Scripts 12.21.2026
+            SyQon Scripts 12.24.2026
          </title>
          <remove>
          </remove>
          <description>
             <p>
                Installs the SyQon scripts under Script &gt; SyQon:
-               Studio v1.1.0-axiomv4-nano-dg, Parallax v1.5, Prism v1.5 and Starless v3.0.2.
-               Studio adds Axiom V4, Axiom Mini, Axiom V3 Legacy, Parallax Nano,
-               DeepGradient Mini and DeepGradient Pro for syqon-cli 1.2.1.
+               Studio v1.2.0, Parallax v1.5, Prism v1.5 and Starless v3.0.2.
+               Studio supports syqon-cli 1.2.2 and adds Parallax V2 (Fast, Ultra,
+               Natural, Planet and Super Resolution for deep sky and planets, which
+               opens as a new image), Max Deblur, the V1.3 Aesthetics and Classic
+               models, Prism Quantum, Axiom V4 ScarRepair Lite and Pro, Scientific
+               Grade and Nebula protection, SCNR for the Stars-Only image, the
+               compute device, SpikeGen1 and RCLH.
                All four scripts are ported to PixInsight's V8 JavaScript engine
                and require PixInsight 1.9.4 or newer.
                The SyQon applications themselves are not included.

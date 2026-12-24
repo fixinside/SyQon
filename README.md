@@ -4,7 +4,7 @@ PixInsight scripts that run the locally installed SyQon applications: Studio, Pa
 
 The scripts come from [SyQon-Hub/PixInsight_Scripts](https://github.com/SyQon-Hub/PixInsight_Scripts). This repository publishes them as a PixInsight update repository.
 
-**Supporting DeepGradient Pro V1**
+**Supporting SyQon Studio 1.2.2: Parallax V2, Prism Quantum, Axiom V4 ScarRepair Lite, RCLH, SpikeGen1 and DeepGradient Pro V1**
 
 ![SyQon Studio](images/syqonpanel.png)
 
