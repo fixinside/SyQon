@@ -6,22 +6,22 @@
       </p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:1.9.99">
-      <package fileName="SyQonScripts12.24.2026.zip" sha1="a45ba66ace90ebd3ba3692198a0a2388bc807855" type="script" releaseDate="20261224">
+      <package fileName="SyQonScripts12.29.2026.zip" sha1="ef3e4a8ea53d2ca5f8cb71239b019c7627f6b53f" type="script" releaseDate="20261229">
          <title>
-            SyQon Scripts 12.24.2026
+            SyQon Scripts 12.29.2026
          </title>
          <remove>
          </remove>
          <description>
             <p>
                Installs the SyQon scripts under Script &gt; SyQon:
-               Studio v1.2.0, Parallax v1.5, Prism v1.5 and Starless v3.0.2.
-               Studio supports syqon-cli 1.2.2 and adds Parallax V2 (Fast, Ultra,
-               Natural, Planet and Super Resolution for deep sky and planets, which
-               opens as a new image), Max Deblur, the V1.3 Aesthetics and Classic
-               models, Prism Quantum, Axiom V4 ScarRepair Lite and Pro, Scientific
-               Grade and Nebula protection, SCNR for the Stars-Only image, the
-               compute device, SpikeGen1 and RCLH.
+               Studio v1.3.0, Parallax v1.5, Prism v1.5 and Starless v3.0.2.
+               Studio supports syqon-cli 1.2.3 and adds Parallax Orbit, which
+               stacks a planetary video (up to 15 seconds) and opens the result
+               as a new image, the Application blend for DeepGradient and
+               Parallax, and a choice of the model with which the Studio editor
+               opens. The editor now also receives the plate solution of the
+               image.
                All four scripts are ported to PixInsight's V8 JavaScript engine
                and require PixInsight 1.9.4 or newer.
                The SyQon applications themselves are not included.
